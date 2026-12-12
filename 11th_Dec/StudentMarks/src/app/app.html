@@ -1,0 +1,60 @@
+
+<div class="container">
+
+  <h2>Student Marks Management</h2>
+
+  <div class="card">
+
+    <h3>Parent Component – Result Summary</h3>
+
+    <hr>
+
+    <div class="summary-row">
+      <span>Student Name</span>
+      <span>{{ name }}</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Total Marks</span>
+      <span>{{ total_marks }} / 300</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Percentage</span>
+      <span>{{ percentage.toFixed(2) }}%</span>
+    </div>
+
+    <div class="summary-row">
+      <span>Result</span>
+      <span [class.pass]="result === 'PASS'"
+            [class.fail]="result === 'FAIL'">
+        {{ result }}
+      </span>
+    </div>
+
+  </div>
+
+  <div class="communication">
+    <span>↓ input()</span>
+    <span>↑ output()</span>
+  </div>
+
+  <div class="card">
+
+    <h3>Child Component – Update Marks</h3>
+
+    <hr>
+
+    <app-student
+      [mathematics]="mathematics"
+      [science]="science"
+      [english]="english"
+      (mathematicsUpdated)="updateMathematics($event)"
+      (scienceUpdated)="updateScience($event)"
+      (englishUpdated)="updateEnglish($event)"
+      (resetRequested)="resetMarks()">
+    </app-student>
+
+  </div>
+
+</div>

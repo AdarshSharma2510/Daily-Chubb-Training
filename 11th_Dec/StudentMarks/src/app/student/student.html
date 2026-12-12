@@ -1,0 +1,36 @@
+
+<h3> </h3>
+
+<div class="subject-row">
+  <span>Mathematics</span>
+
+  <div class="controls">
+    <button (click)="decreaseMathematics()">−</button>
+    <span>{{ mathematics() }}</span>
+    <button (click)="increaseMathematics()">+</button>
+  </div>
+</div>
+
+<div class="subject-row">
+  <span>Science</span>
+
+  <div class="controls">
+    <button (click)="decreaseScience()">−</button>
+    <span>{{ science() }}</span>
+    <button (click)="increaseScience()">+</button>
+  </div>
+</div>
+
+<div class="subject-row">
+  <span>English</span>
+
+  <div class="controls">
+    <button (click)="decreaseEnglish()">−</button>
+    <span>{{ english() }}</span>
+    <button (click)="increaseEnglish()">+</button>
+  </div>
+</div>
+
+<button class="reset-button" (click)="resetMarks()">
+  Reset Marks
+</button>
