@@ -1,0 +1,21 @@
+<div class="details">
+
+  @if (product) {
+
+    <h2>Product Details</h2>
+
+    <p><b>ID:</b> {{ product.id }}</p>
+
+    <p><b>Product:</b> {{ product.name }}</p>
+
+    <p><b>Price:</b> ₹{{ product.price.toLocaleString('en-IN') }}</p>
+
+    <button routerLink="/products">Back to Products</button>
+
+  }
+  @else {
+    <h2>Product Not Found</h2>
+    <button routerLink="/products">Go Back</button>
+  }
+
+</div>
