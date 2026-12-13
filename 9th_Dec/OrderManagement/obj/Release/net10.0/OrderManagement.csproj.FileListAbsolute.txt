@@ -1,0 +1,15 @@
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\bin\Release\net10.0\OrderManagement.exe
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\bin\Release\net10.0\OrderManagement.deps.json
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\bin\Release\net10.0\OrderManagement.runtimeconfig.json
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\bin\Release\net10.0\OrderManagement.dll
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\bin\Release\net10.0\OrderManagement.pdb
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\obj\Release\net10.0\OrderManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\obj\Release\net10.0\OrderManagement.AssemblyInfoInputs.cache
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\obj\Release\net10.0\OrderManagement.AssemblyInfo.cs
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\obj\Release\net10.0\OrderManagement.csproj.CoreCompileInputs.cache
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\obj\Release\net10.0\OrderManagement.dll
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\obj\Release\net10.0\refint\OrderManagement.dll
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\obj\Release\net10.0\OrderManagement.pdb
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\obj\Release\net10.0\OrderManagement.genruntimeconfig.cache
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\obj\Release\net10.0\ref\OrderManagement.dll
+C:\Users\adars\Desktop\Chubb Training\SDLC\OrderManagement\obj\Release\net10.0\OrderMan.0917E44C.Up2Date

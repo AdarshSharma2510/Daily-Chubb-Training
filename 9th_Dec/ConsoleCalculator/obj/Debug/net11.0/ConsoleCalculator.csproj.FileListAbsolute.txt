@@ -1,0 +1,16 @@
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\bin\Debug\net11.0\ConsoleCalculator.exe
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\bin\Debug\net11.0\ConsoleCalculator.deps.json
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\bin\Debug\net11.0\ConsoleCalculator.runtimeconfig.json
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\bin\Debug\net11.0\ConsoleCalculator.runtimeconfig.dev.json
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\bin\Debug\net11.0\ConsoleCalculator.dll
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\bin\Debug\net11.0\ConsoleCalculator.pdb
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\obj\Debug\net11.0\ConsoleCalculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\obj\Debug\net11.0\ConsoleCalculator.AssemblyInfoInputs.cache
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\obj\Debug\net11.0\ConsoleCalculator.AssemblyInfo.cs
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\obj\Debug\net11.0\ConsoleCalculator.csproj.CoreCompileInputs.cache
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\obj\Debug\net11.0\ConsoleCalculator.dll
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\obj\Debug\net11.0\refint\ConsoleCalculator.dll
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\obj\Debug\net11.0\ConsoleCalculator.pdb
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\obj\Debug\net11.0\ConsoleCalculator.genruntimeconfig.cache
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\obj\Debug\net11.0\ref\ConsoleCalculator.dll
+C:\Users\adars\Desktop\Chubb Training\SDLC\ConsoleCalculator\obj\Debug\net11.0\ConsoleC.C41015CB.Up2Date
