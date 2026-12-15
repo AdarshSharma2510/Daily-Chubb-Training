@@ -1,0 +1,37 @@
+
+<h1>Angular RxJS Publisher Subscriber Demo</h1>
+
+<hr>
+
+<h2>1. Square of Five Numbers</h2>
+<button (click)="calculateSquares()">Calculate Squares</button>
+
+<p>Result: {{ squareResult.join(', ') }}</p>
+
+<hr>
+
+<h2>2. Salaries Greater Than ₹50,000</h2>
+<button (click)="filterSalaries()">Filter Salaries</button>
+
+<p>Result: {{ salaryResult.join(', ') }}</p>
+
+<hr>
+
+<h2>3. Generate Ten Numbers</h2>
+<button (click)="generateNumbers()">Generate Numbers</button>
+
+<p>Result: {{ intervalResult.join(', ') }}</p>
+
+<hr>
+
+<h2>4. Multiples of 5 Every Second</h2>
+<button (click)="generateMultiples()">Generate Multiples</button>
+
+<p>Result: {{ multiplesResult.join(', ') }}</p>
+
+<hr>
+
+<h2>5. Even Numbers and Their Squares</h2>
+<button (click)="generateEvenSquares()">Generate Even Squares</button>
+
+<p>Result: {{ evenSquareResult.join(', ') }}</p>
