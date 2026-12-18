@@ -1,13 +1,15 @@
 <h2>Login</h2>
 
-<p>Please login to access the Payroll page.</p>
-
-<input type="text" placeholder="Username">
+<input type="text" placeholder="Username" #username>
 
 <br><br>
 
-<input type="password" placeholder="Password">
+<input type="password" placeholder="Password" #password>
 
 <br><br>
 
-<button>Login</button>
+<button (click)="login(username.value, password.value)">
+  Login
+</button>
+
+<p style="color: red">{{ errorMessage() }}</p>
