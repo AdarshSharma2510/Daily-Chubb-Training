@@ -2,6 +2,7 @@ import { Routes } from '@angular/router';
 import { Home } from './home/home';
 import { Login } from './login/login';
 import { authGuard } from './auth-guard';
+import { reportsResolver } from './reports-resolver';
 
 export const routes: Routes = [
 
@@ -18,8 +19,13 @@ export const routes: Routes = [
 
   {
     path: 'reports',
+
     loadComponent: () =>
-      import('./reports/reports').then(m => m.Reports)
+      import('./reports/reports').then(m => m.Reports),
+
+    resolve: {
+      reportData: reportsResolver
+    }
   }
 
 ];

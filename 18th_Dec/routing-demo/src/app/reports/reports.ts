@@ -1,9 +1,24 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { ActivatedRoute } from '@angular/router';
 
 @Component({
-  imports: [],
   selector: 'app-reports',
-  styleUrl: './reports.css',
+  imports: [],
   templateUrl: './reports.html',
+  styleUrl: './reports.css'
 })
-export class Reports {}
+export class Reports {
+
+  route = inject(ActivatedRoute);
+
+  report = this.route.snapshot.data['reportData'];
+
+  constructor() {
+1
+    console.log('Reports component created');
+
+    console.log(this.report);
+
+  }
+
+}
