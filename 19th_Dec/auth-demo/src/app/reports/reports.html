@@ -1,0 +1,14 @@
+<h2>Reports</h2>
+
+<p>Sample reports available in this tutorial.</p>
+
+<ul>
+  @for (report of reports; track report.name) {
+    <li>
+      <strong>{{ report.name }}</strong>
+      — {{ report.period }} ({{ report.status }})
+    </li>
+  }
+</ul>
+
+<p><a routerLink="/">Back to home</a></p>

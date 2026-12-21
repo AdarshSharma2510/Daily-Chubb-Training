@@ -1,0 +1,33 @@
+<h2>Sign in</h2>
+
+<form (ngSubmit)="login()">
+  <p>
+    <label for="username">Username</label>
+    <input
+      id="username"
+      name="username"
+      type="text"
+      [(ngModel)]="username"
+      required
+    />
+  </p>
+
+  <p>
+    <label for="password">Password</label>
+    <input
+      id="password"
+      name="password"
+      type="password"
+      [(ngModel)]="password"
+      required
+    />
+  </p>
+
+  <button type="submit">Sign in</button>
+</form>
+
+@if (errorMessage()) {
+  <p role="alert">{{ errorMessage() }}</p>
+}
+
+<p><a routerLink="/">Back to home</a></p>

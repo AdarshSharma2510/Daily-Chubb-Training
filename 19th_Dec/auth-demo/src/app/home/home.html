@@ -1,0 +1,10 @@
+<h2>Welcome to the payroll tutorial</h2>
+
+<p>Use this demo to explore sign-in, payroll, reports, and administrator access.</p>
+
+@if (auth.isLoggedIn()) {
+  <p><a routerLink="/payroll">Go to payroll</a></p>
+  <p><a routerLink="/reports">View reports</a></p>
+} @else {
+  <p><a routerLink="/login">Sign in to continue</a></p>
+}

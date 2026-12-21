@@ -1,0 +1,20 @@
+<header>
+  <h1>Payroll Tutorial</h1>
+
+  <nav aria-label="Main navigation">
+    <a routerLink="/">Home</a>
+    <a routerLink="/payroll">Payroll</a>
+    <a routerLink="/reports">Reports</a>
+
+    @if (auth.isLoggedIn()) {
+      <a routerLink="/admin">Administration</a>
+      <button type="button" (click)="logout()">Log out</button>
+    } @else {
+      <a routerLink="/login">Log in</a>
+    }
+  </nav>
+</header>
+
+<main>
+  <router-outlet />
+</main>
