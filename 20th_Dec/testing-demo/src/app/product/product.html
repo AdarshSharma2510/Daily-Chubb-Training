@@ -1,0 +1,11 @@
+<h2>Product Discount Calculator</h2>
+
+<p>Product Price: {{ price | currency:'INR' }}</p>
+
+<button (click)="calculate_final_price()">
+  Calculate Discount
+</button>
+
+@if (final_price !== null) {
+  <h3>Final Price: {{ final_price | currency:'INR' }}</h3>
+}
