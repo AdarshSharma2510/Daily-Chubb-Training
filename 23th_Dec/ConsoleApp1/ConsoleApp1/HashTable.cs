@@ -3,7 +3,7 @@ using System.Collections;
 
 class HashTable
 {
-    public static void hash(string[] args)
+    public static void hashs(string[] args)
     {
         Hashtable employees = new Hashtable();
 

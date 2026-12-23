@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 
-class Program
+class Stack
 {
-    public static void Main(string[] args)
+    public static void stack(string[] args)
     {
         Stack<int> numbers = new Stack<int>();
 

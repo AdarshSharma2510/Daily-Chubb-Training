@@ -21,9 +21,9 @@ class Ticket
     }
 }
 
-class Program
+class TechnicalSupport
 {
-    static void Main(string[] args)
+    static void tech(string[] args)
     {
         Queue<Ticket> pendingTickets = new Queue<Ticket>();
         Stack<Ticket> resolvedTickets = new Stack<Ticket>();

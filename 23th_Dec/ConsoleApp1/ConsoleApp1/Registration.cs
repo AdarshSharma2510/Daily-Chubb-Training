@@ -146,9 +146,9 @@ class CourseManager
     }
 }
 
-class Program
+class Registration
 {
-    static void Main(string[] args)
+    static void reg(string[] args)
     {
         CourseManager manager = new CourseManager();
 

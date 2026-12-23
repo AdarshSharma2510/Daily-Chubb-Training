@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 
-class Program
+class Queue
 {
-    public static void Main(string[] args)
+    public static void queue(string[] args)
     {
         SortedDictionary<int, string> employees =
             new SortedDictionary<int, string>();

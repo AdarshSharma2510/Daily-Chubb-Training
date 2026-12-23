@@ -1,9 +1,9 @@
 ﻿using System;
 using System.Collections.Generic;
 
-class Program
+class HashSet
 {
-    public static void Main(string[] args)
+    public static void hashset(string[] args)
     {
         HashSet<int> numbers = new HashSet<int>()
         {
