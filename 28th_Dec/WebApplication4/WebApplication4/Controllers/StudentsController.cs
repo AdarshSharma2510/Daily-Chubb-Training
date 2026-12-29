@@ -95,4 +95,45 @@ public class StudentsController : ControllerBase
     {
         return _context.Student.Any(e => e.ID == id);
     }
+
+    [HttpGet("eager/{id}")] // Fetching Product information from amazon, Orders, Customers
+    public async Task<IActionResult> EagerLoading(int id)
+    {
+        var student = await _context.Student
+            .Include(s => s.Course)
+            .FirstOrDefaultAsync(s => s.ID == id);
+
+        if (student == null)
+            return NotFound();
+
+        return Ok(new
+        {
+            student.ID,
+            student.FirstName,
+            CourseName = student.Course?.CourseName
+        });
+    }
+
+    [HttpGet("lazy/{id}")]
+    public async Task<IActionResult> LazyLoading(int id)
+    {
+        var student = await _context.Student
+            .FirstOrDefaultAsync(s => s.ID == id);
+
+        if (student == null)
+            return NotFound();
+
+        Console.WriteLine("Student loaded");
+
+        Console.WriteLine("Accessing Course now...");
+
+        var courseName = student.Course?.CourseName;
+
+        return Ok(new
+        {
+            student.ID,
+            student.FirstName,
+            CourseName = courseName
+        });
+    }
 }

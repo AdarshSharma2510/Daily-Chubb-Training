@@ -1,0 +1,30 @@
+
+<h3>Total Employees: {{ employees().length }}</h3>
+
+<table border="1" cellpadding="10" cellspacing="0" width="100%">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Department</th>
+            <th>Designation</th>
+            <th>Salary (₹)</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @for (emp of employees(); track emp.id) {
+            <tr>
+                <td>{{ emp.id }}</td>
+                <td>{{ emp.name }}</td>
+                <td>{{ emp.department }}</td>
+                <td>{{ emp.designation }}</td>
+                <td>{{ emp.salary }}</td>
+            </tr>
+        } @empty {
+            <tr>
+                <td colspan="5">No employees found.</td>
+            </tr>
+        }
+    </tbody>
+</table>

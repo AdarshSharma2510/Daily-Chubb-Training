@@ -20,6 +20,23 @@ namespace WebApplication4.Migrations
 
             SqlServerModelBuilderExtensions.UseIdentityColumns(modelBuilder);
 
+            modelBuilder.Entity("WebApplication4.Models.Course", b =>
+                {
+                    b.Property<int>("CourseId")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("CourseId"));
+
+                    b.Property<string>("CourseName")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("CourseId");
+
+                    b.ToTable("Courses");
+                });
+
             modelBuilder.Entity("WebApplication4.Models.Student", b =>
                 {
                     b.Property<int>("ID")
@@ -31,6 +48,9 @@ namespace WebApplication4.Migrations
                     b.Property<string>("Address")
                         .IsRequired()
                         .HasColumnType("nvarchar(max)");
+
+                    b.Property<int?>("CourseId")
+                        .HasColumnType("int");
 
                     b.Property<string>("FirstName")
                         .IsRequired()
@@ -45,7 +65,18 @@ namespace WebApplication4.Migrations
 
                     b.HasKey("ID");
 
+                    b.HasIndex("CourseId");
+
                     b.ToTable("Student");
+                });
+
+            modelBuilder.Entity("WebApplication4.Models.Student", b =>
+                {
+                    b.HasOne("WebApplication4.Models.Course", "Course")
+                        .WithMany()
+                        .HasForeignKey("CourseId");
+
+                    b.Navigation("Course");
                 });
 #pragma warning restore 612, 618
         }
