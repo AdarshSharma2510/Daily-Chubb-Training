@@ -1,0 +1,47 @@
+```html
+<h1>Product Catalog</h1>
+
+@if (errorMessage) {
+  <p style="color: red;">{{ errorMessage }}</p>
+}
+
+@if (products.length > 0) {
+  <h3>Total Products: {{ products.length }}</h3>
+
+  <div class="product-container">
+    @for (product of products; track product.id) {
+      <div class="product-card">
+
+        <img
+          [src]="product.thumbnail"
+          [alt]="product.title"
+          class="product-image"
+        >
+
+        <div class="product-info">
+          <h3>
+            <a [routerLink]="['/products', product.id]">
+              {{ product.title }}
+            </a>
+          </h3>
+
+          <p class="category">{{ product.category }}</p>
+
+          <p>{{ product.description }}</p>
+
+          <p class="price">{{ product.price | currency }}</p>
+
+          <p>Stock: {{ product.stock }}</p>
+
+          <a [routerLink]="['/products', product.id]" class="details-link">
+            View Details
+          </a>
+        </div>
+
+      </div>
+    }
+  </div>
+} @else if (!errorMessage) {
+  <p>Loading products...</p>
+}
+```
